@@ -1,0 +1,1 @@
+print("¡Aplicación ejecutada con éxito en el Pipeline!")
